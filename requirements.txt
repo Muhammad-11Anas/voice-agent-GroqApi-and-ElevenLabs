@@ -1,0 +1,11 @@
+groq
+elevenlabs
+python-dotenv
+numpy
+
+# desktop app (main.py)
+sounddevice
+keyboard
+
+# web app (app.py)
+streamlit

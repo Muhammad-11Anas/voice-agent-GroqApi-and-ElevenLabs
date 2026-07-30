@@ -1,0 +1,12 @@
+# Streamlit's own theming - no CSS involved.
+# One accent color plus neutrals, applied across the whole app.
+[theme]
+base = "light"
+primaryColor = "#2E6F6B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5F5"
+textColor = "#16211F"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
